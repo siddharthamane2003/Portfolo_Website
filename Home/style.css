@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+}
+
+.contoiner {
+  display: flex;
+  flex-direction: row;
+  background-color: aqua;
+  height: 100vh;
+}
+
+.box1 {
+
+  width: 20%;
+  height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  padding: 5px;
+}
+
+
+
+#profile_pic {
+
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.navigate {
+  position: relative;
+  padding-top: 100px;
+  padding-left: 5px;
+
+}
+
+
+
+
+.aligmnet {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  gap: 30px;
+  align-items: baseline;
+
+}
+
+
+.box2 {
+  background-image: url("profile-bg-5.webp");
+
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  width: 80%;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding-left: 100px;
+}
+
+
+.navigate {
+  font-family: Arial, sans-serif;
+}
+
+.navigate p {
+  margin: 1px 0;
+}
+
+.navigate p:first-child {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.navigate p:nth-child(2) {
+  font-size: 25px;
+}
+
+.navigate p:nth-child(3) {
+  font-size: 20px;
+}
+
+
+.favicon {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  height: 20%;
+  width: 20%;
+  padding-bottom: 20px;
+
+
+}
+
+/* No animation for "Siddharth Amane" */
+.name {
+    opacity: 1;
+}
+
+/* "I'm Full Stack Developer" fades in first */
+.role {
+    animation: fadeIn 2s ease-in-out forwards;
+    animation-delay: 1s; /* start after half a second */
+    opacity: 0;
+}
+
+/* "Traveller" slides in after the first line finishes */
+.xtra {
+    animation: slideIn 2s ease-out forwards;
+    animation-delay: 2.6s; /* starts after the role animation ends */
+    opacity: 0;
+}
+
+/* ✨ Keyframes */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+ 
+
+ 
